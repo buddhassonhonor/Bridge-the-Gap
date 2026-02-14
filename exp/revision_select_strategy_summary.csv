@@ -1,0 +1,4 @@
+strategy,median_runtime_s,mean_iterations,solved
+batch,150.0,0.0,0
+min_delta5,150.0,0.0,0
+worst5,150.0,0.0,0

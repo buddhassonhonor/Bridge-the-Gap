@@ -1,0 +1,13 @@
+dataset,bins,runtime_s,kernel_size,success
+iris,2,150.0,16,0
+iris,4,150.0,51,0
+iris,8,150.0,115,0
+wine,2,150.0,135,0
+wine,4,150.0,178,0
+wine,8,150.0,178,0
+cancer,2,150.0,514,0
+cancer,4,150.0,569,0
+cancer,8,150.0,569,0
+synthetic,2,150.0,998,0
+synthetic,4,150.0,1000,0
+synthetic,8,150.0,1000,0

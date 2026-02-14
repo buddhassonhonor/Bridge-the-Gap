@@ -1,0 +1,4 @@
+bins,median_runtime_s,median_kernel_size,solved
+2,150.0,324.5,0
+4,150.0,373.5,0
+8,150.0,373.5,0
